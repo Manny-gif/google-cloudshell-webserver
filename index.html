@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cool Interactive Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-align: center;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    }
+
+    p {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 1.2rem;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 2rem;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.3s, background 0.3s;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .emoji {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      transition: transform 0.3s;
+    }
+
+    .card:hover .emoji {
+      transform: rotate(15deg) scale(1.1);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.5rem;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #e0e0e0;
+    }
+
+    footer {
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to My Cool Page</h1>
+  <p>Hover over the cards to see the magic!</p>
+
+  <div class="card-container">
+    <div class="card">
+      <div class="emoji">⭐</div>
+      <h3>Shine Bright</h3>
+      <p>Be the star of your own story. Keep learning and growing every day!</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🔥</div>
+      <h3>Stay Fired Up</h3>
+      <p>Keep your passion alive. Every small step counts!</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🚀</div>
+      <h3>Launch Forward</h3>
+      <p>Take bold steps. Don’t be afraid to explore new horizons.</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Cool Interactive Page. All rights reserved.
+  </footer>
+
+</body>
+</html>
